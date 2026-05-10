@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs (the plugin writes these into wp-content/uploads, but cover the local case too)
+*.log
+logs/
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem

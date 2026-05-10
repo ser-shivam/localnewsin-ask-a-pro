@@ -1,0 +1,434 @@
+/* Banner Rental Booking Form Styles */
+
+.aap-banner-rental-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.aap-rental-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1d2327;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.aap-rental-form {
+    background: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.aap-rental-step {
+    min-height: 400px;
+}
+
+.aap-rental-step h3 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #1d2327;
+    font-size: 22px;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f1;
+}
+
+/* Banner Type Selection */
+.aap-banner-type-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.aap-banner-type-option {
+    display: block;
+    cursor: pointer;
+}
+
+.aap-banner-type-option input[type="radio"] {
+    display: none;
+}
+
+.aap-banner-type-card {
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s;
+    background: #fff;
+}
+
+.aap-banner-type-option input[type="radio"]:checked + .aap-banner-type-card {
+    border-color: #0073aa;
+    background: #f0f7fc;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+.aap-banner-type-card strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #1d2327;
+}
+
+.aap-banner-price {
+    display: block;
+    font-size: 18px;
+    color: #0073aa;
+    font-weight: 600;
+}
+
+/* Month Picker */
+.aap-month-picker {
+    margin-top: 20px;
+}
+
+.aap-month-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.aap-month-option {
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    background: #fff;
+    position: relative;
+}
+
+.aap-month-option strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #1d2327;
+}
+
+.aap-month-status {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.aap-month-available {
+    border-color: #46b450;
+    background: #f7fcf0;
+}
+
+.aap-month-available .aap-month-status {
+    background: #46b450;
+    color: #fff;
+}
+
+.aap-month-booked {
+    border-color: #dc3232;
+    background: #fcf0f1;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.aap-month-booked .aap-month-status {
+    background: #dc3232;
+    color: #fff;
+}
+
+.aap-month-unavailable {
+    border-color: #ccc;
+    background: #f5f5f5;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.aap-month-selected {
+    border-color: #0073aa !important;
+    background: #e5f5fa !important;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.2) !important;
+}
+
+.aap-month-start {
+    border-left-width: 4px;
+    border-left-color: #0073aa;
+}
+
+.aap-month-end {
+    border-right-width: 4px;
+    border-right-color: #0073aa;
+}
+
+/* Step Actions */
+.aap-step-actions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.aap-step-actions .aap-button {
+    min-width: 120px;
+}
+
+/* Selected Months Display */
+#selected-months-display {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f0f7fc;
+    border: 1px solid #0073aa;
+    border-radius: 6px;
+}
+
+#selected-months-display strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #1d2327;
+}
+
+#total-price-display {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+/* Form Controls */
+.aap-form-control {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.aap-form-control:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+.aap-form-group {
+    margin-bottom: 20px;
+}
+
+.aap-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.aap-form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.description {
+    margin-top: 5px;
+    color: #646970;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Alerts */
+.aap-alert {
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.aap-alert-info {
+    background: #e5f5fa;
+    border-left: 4px solid #0073aa;
+    color: #0073aa;
+}
+
+.aap-alert-warning {
+    background: #fff3cd;
+    border-left: 4px solid #ffb900;
+    color: #856404;
+}
+
+.aap-alert-error {
+    background: #fcf0f1;
+    border-left: 4px solid #dc3232;
+    color: #721c24;
+}
+
+/* Buttons */
+.aap-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.aap-button-primary {
+    background: #0073aa;
+    color: #fff;
+}
+
+.aap-button-primary:hover:not(:disabled) {
+    background: #005a87;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.aap-button-secondary {
+    background: #f5f5f5;
+    color: #333;
+}
+
+.aap-button-secondary:hover:not(:disabled) {
+    background: #e0e0e0;
+}
+
+.aap-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.aap-button:not(:disabled) {
+    opacity: 1 !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+}
+
+/* Flatpickr Calendar Customization */
+.aap-calendar-container {
+    margin-top: 20px;
+}
+
+#aap-date-range-picker {
+    font-size: 16px;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    transition: all 0.3s;
+}
+
+#aap-date-range-picker:focus {
+    border-color: #0073aa;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+/* Flatpickr calendar styling */
+.flatpickr-calendar {
+    font-family: inherit;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.flatpickr-day.booked-date {
+    background-color: #ffebee !important;
+    color: #c62828 !important;
+    cursor: not-allowed !important;
+    text-decoration: line-through;
+}
+
+.flatpickr-day.booked-date:hover {
+    background-color: #ffebee !important;
+    color: #c62828 !important;
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange {
+    background: #0073aa !important;
+    border-color: #0073aa !important;
+    color: #fff !important;
+}
+
+.flatpickr-day.inRange {
+    background: #e3f2fd !important;
+    border-color: #e3f2fd !important;
+    color: #0073aa !important;
+}
+
+.flatpickr-day.today {
+    border-color: #0073aa;
+    font-weight: 600;
+}
+
+.flatpickr-day:hover:not(.booked-date):not(.disabled) {
+    background: #f0f7fc;
+    border-color: #0073aa;
+}
+
+/* Hotel-style booking interface */
+.aap-calendar-container {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#selected-dates-display {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .aap-banner-rental-container {
+        padding: 15px;
+    }
+    
+    .aap-rental-form {
+        padding: 20px;
+    }
+    
+    .aap-banner-type-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .aap-month-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+    
+    .aap-step-actions {
+        flex-direction: column;
+    }
+    
+    .aap-step-actions .aap-button {
+        width: 100%;
+    }
+    
+    #aap-date-range-picker {
+        width: 100%;
+        font-size: 14px;
+    }
+    
+    .flatpickr-calendar {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
